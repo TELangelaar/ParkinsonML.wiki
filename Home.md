@@ -1,4 +1,4 @@
 # Parkinson Machine Learning Pagina!
 Ipsum Lorem
-## Hier kunnen we bruikbare bronnen en ideëen delen.
-Ipsum Lorem
+## Artikelen:
+Originele artikel: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0188226#sec008
